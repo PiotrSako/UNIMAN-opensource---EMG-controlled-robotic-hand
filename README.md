@@ -56,4 +56,4 @@ hand motion*.
 
 Email: piotrsakowski333@gmail.com  
 LinkedIn: https://www.linkedin.com/in/sako-piotr/
-ORCID: https://orcid.org/my-orcid?orcid=0009-0002-8778-8146
+ORCID: https://orcid.org/0009-0002-8778-8146
